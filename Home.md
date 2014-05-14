@@ -14,6 +14,14 @@ Modifying events.
 User response to event invitations.
 **Done** --ZmjbS
 
+[Calendar works](https://github.com/ZmjbS/tsar/issues?milestone=2)
+Calendar displays events and is browsable.
+**Done** --ZmjbS
+
+[Responsive layout](https://github.com/ZmjbS/tsar/issues?milestone=11)
+Layout laid out with Bootstrap 2.0.
+**Done** --ZmjbS
+
 **[Realtime event attendance](https://github.com/ZmjbS/tsar/issues?milestone=13)**
 In progress. --snjokall
 
@@ -24,6 +32,9 @@ Started but inactive. At one point the idea was to connect this to Íslykill or 
 Feature completed. Needs a showcase. --ZmjbS
 
 ## Features for later releases
+
+**[Email support](https://github.com/ZmjbS/tsar/issues?milestone=14)**
+Not started. **High** on the list of priorities. Shouldn't be too hard.
 
 **[Event participant number restrictions](https://github.com/ZmjbS/tsar/issues?milestone=12&state=open)**
 Not started (but partly implemented, though commented out, in models, views and templates). **High** on the list of priorities.
