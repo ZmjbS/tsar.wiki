@@ -1,37 +1,41 @@
-Roadmap
+# Roadmap
 
-[Event submission](https://github.com/ZmjbS/tsar/issues?milestone=1&state=open)
+## Milestones for Release 1
+
+[Event submission](https://github.com/ZmjbS/tsar/issues?milestone=1)
 Creating events in the database.
-In progress, mostly done. ZmjbS
+**Done** --ZmjbS
 
-[Event editing](https://github.com/ZmjbS/tsar/issues?milestone=4&state=open)
+[Event editing](https://github.com/ZmjbS/tsar/issues?milestone=4)
 Modifying events.
-In progress, mostly done. ZmjbS
+**Done** --ZmjbS
 
-[Event invitation responses](https://github.com/ZmjbS/tsar/issues?milestone=3&state=open)
+[Event invitation responses](https://github.com/ZmjbS/tsar/issues?milestone=3)
 User response to event invitations.
-In progress, mostly done. ZmjbS
+**Done** --ZmjbS
 
-[Realtime event attendance](https://github.com/ZmjbS/tsar/issues?milestone=13&state=open)
-In progress. snjokall
+**[Realtime event attendance](https://github.com/ZmjbS/tsar/issues?milestone=13)**
+In progress. --snjokall
 
-**[Member login](https://github.com/ZmjbS/tsar/issues?milestone=5&state=open)**
-Started but inactive. **High** on the list of priorities.
+**[Member login](https://github.com/ZmjbS/tsar/issues?milestone=5)**
+Started but inactive. At one point the idea was to connect this to Íslykill or ICE-SAR's database but little has budged on those fronts. As a last resort we'll just manage login and logoff with the Django user system.
 
-**[Event tags](https://github.com/ZmjbS/tsar/issues?milestone=9&state=open)**
-Not started. **High** on the list of priorities.
+**[Event tags](https://github.com/ZmjbS/tsar/issues?milestone=9)**
+Feature completed. Needs a showcase. --ZmjbS
+
+## Features for later releases
 
 **[Event participant number restrictions](https://github.com/ZmjbS/tsar/issues?milestone=12&state=open)**
-Not started (but partly implemented, though commented out, in models, views and templates). **Moderately high** on the list of priorities.
+Not started (but partly implemented, though commented out, in models, views and templates). **High** on the list of priorities.
+
+**[Member invitation](https://github.com/ZmjbS/tsar/issues?milestone=6&state=open)**
+Not started. **High** on the list of priorities. We can add members through the interface or via fixtures but this will make the signup significantly simpler.
 
 **[Event geodata](https://github.com/ZmjbS/tsar/issues?milestone=10&state=open)**
 Not started. **Moderately high** on the list of priorities.
 
 **[Group statistics](https://github.com/ZmjbS/tsar/issues?milestone=8&state=open)**
 Started. Concept put up and some work done on picking graphing software for bar charts. **Moderately high** on list of priorities as it's a useful tool for group managers.
-
-**[Member invitation](https://github.com/ZmjbS/tsar/issues?milestone=6&state=open)**
-Not started. **Moderately high** on the list of priorities as we can add members through the interface or via fixtures but it would make the signup simpler.
 
 **[Abstract statistics generator](https://github.com/ZmjbS/tsar/issues?milestone=7&state=open)**
 Not started. **Low** on the list of priorities (very useful but not necessary before there is data to analyse).
