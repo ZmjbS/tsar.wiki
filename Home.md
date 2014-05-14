@@ -28,8 +28,8 @@ In progress. --snjokall
 **[Member login](https://github.com/ZmjbS/tsar/issues?milestone=5)**
 Started but inactive. At one point the idea was to connect this to Íslykill or ICE-SAR's database but little has budged on those fronts. As a last resort we'll just manage login and logoff with the Django user system.
 
-**[Event tags](https://github.com/ZmjbS/tsar/issues?milestone=9)**
-Feature completed. Needs a showcase. --ZmjbS
+[Event tags](https://github.com/ZmjbS/tsar/issues?milestone=9)
+**Done.** --ZmjbS
 
 ## Features for later releases
 
