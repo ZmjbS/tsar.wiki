@@ -33,6 +33,9 @@ Started but inactive. At one point the idea was to connect this to Íslykill or 
 
 ## Features for later releases
 
+**[Handle incorrect requests](https://github.com/ZmjbS/tsar/issues?milestone=20)**
+Not started. Not critical, but **Very High** on the list of priorities. Might even try to get this into RC1.
+
 **[Email support](https://github.com/ZmjbS/tsar/issues?milestone=14)**
 Not started. **High** on the list of priorities. Shouldn't be too hard.
 
