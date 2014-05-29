@@ -31,6 +31,9 @@ Started but inactive. At one point the idea was to connect this to Íslykill or 
 [Event tags](https://github.com/ZmjbS/tsar/issues?milestone=9)
 **Done.** --ZmjbS
 
+**[Release Candidate 1](https://github.com/ZmjbS/tsar/issues?milestone=17)**
+A collection of various orphan enhancements and bugs that need to be squashed before the release.
+
 ## Features for later releases
 
 **[Handle incorrect requests](https://github.com/ZmjbS/tsar/issues?milestone=20)**
