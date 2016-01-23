@@ -2,9 +2,9 @@
 
 ## Milestones for Release 1
 
-**[Event submission](https://github.com/ZmjbS/tsar/issues?milestone=1)**
+[Event submission](https://github.com/ZmjbS/tsar/issues?milestone=1)
 Creating events in the database.
-All done aside from sanitising submitted data.
+**Done** --ZmjbS
 
 [Event editing](https://github.com/ZmjbS/tsar/issues?milestone=4)
 Modifying events.
