@@ -57,5 +57,8 @@ Not started. **Moderately high** on the list of priorities.
 **[Group statistics](https://github.com/ZmjbS/tsar/issues?milestone=8&state=open)**
 Started. Concept put up and some work done on picking graphing software for bar charts. **Moderately high** on list of priorities as it's a useful tool for group managers.
 
+**[[External authorisation server]]**
+@iceoscara started working on this some time ago and had a server up. This feature hasn't since not gotten much attention. Not necessary and so **Low** on the list of priorities, but would be nice so that one can use the same user database for other services to authenticate against. Before moving to such a system, we'd have to make sure that the other services that we'd like to be able to use can also authenticate against it.
+
 **[Abstract statistics generator](https://github.com/ZmjbS/tsar/issues?milestone=7&state=open)**
 Not started. **Low** on the list of priorities (very useful but not necessary before there is data to analyse).
